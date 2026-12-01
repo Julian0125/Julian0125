@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**Julian0125/Julian0125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Julian 👋
 
-Here are some ideas to get you started:
+🎓 Systems Engineering student at Universidad Industrial de Santander (UIS), Colombia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in software development, backend development and databases.
+
+### Technologies
+
+- **Languages:** Java, JavaScript, C
+- **Backend:** Spring Boot, Node.js, Express
+- **Frontend:** React, Vite, Tailwind CSS
+- **Databases:** PostgreSQL, MySQL, SQLite
+- **Tools:** Git, GitHub
+
+### Projects
+
+- **Servify:** Web platform designed to connect users with service providers.
+- **WheelsUIS:** University ridesharing application developed to connect passengers and drivers.
+
+### Currently
+
+- Improving my backend development skills.
+- Building software projects.
+- Learning and exploring new technologies.
